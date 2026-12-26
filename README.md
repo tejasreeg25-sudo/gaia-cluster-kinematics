@@ -8,7 +8,7 @@ This project identifies stellar members of the **Pleiades (M45)** open cluster a
 ## Methodology
 1. **Data Acquisition & Quality Filtering (`notebooks/01_pleiades_gaia_query.ipynb`):** Queried **15,831 sources** within a $2^\circ$ radius of M45 ($\alpha = 56.75^\circ, \delta = +24.12^\circ$) via `astroquery.gaia` using ADQL, applying standard astrometric quality cuts (`parallax > 0`, `parallax_over_error > 10`, and `ruwe < 1.4`).
 2. **Unsupervised Kinematic Clustering (`notebooks/02_dbscan_hr_diagram.ipynb`):** Standardized 3D phase-space coordinates ($\mu_{\alpha^*}, \mu_\delta, \varpi$) and applied **DBSCAN** (`eps=0.25`, `min_samples=15`) to isolate **923 co-moving cluster members** from background Milky Way field stars.
-3. **Photometric Calibration:** Derived physical distances ($d = 1000/\varpi$) and absolute $G$-band magnitudes ($M_G = G + 5\log_{10}(\varpi/100)$) to map the cluster main sequence.
+3. **Photometric Calibration:** Derived physical distances ($d = 1000/\varpi$) and absolute $G$-band magnitudes ( $M_G = G + 5\log_{10}(\varpi/100)$ ) to map the cluster main sequence.
 
 ## Key Results
 * **Cluster Membership:** Isolated **923 high-confidence members** centered at $(\mu_{\alpha^*}, \mu_\delta) \approx (+20.0, -45.5)\text{ mas yr}^{-1}$.
